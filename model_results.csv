@@ -1,0 +1,8 @@
+model,MAE,precision_over,recall_over,better_than_baseline
+Baseline (tomorrow = today),5.349,0.5588,0.5758,0.0
+Linear (Ridge) | A: today only,5.5115,0.5581,0.7273,-0.0304
+Random Forest | A: today only,5.2449,0.55,0.6667,0.0195
+Gradient Boosting | A: today only,5.551,0.5116,0.6667,-0.0378
+Linear (Ridge) | B: + tomorrow weather,7.0081,0.3944,0.8485,-0.3102
+Random Forest | B: + tomorrow weather,5.1386,0.5814,0.7576,0.0393
+Gradient Boosting | B: + tomorrow weather,5.4257,0.5714,0.7273,-0.0143
